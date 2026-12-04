@@ -2,6 +2,11 @@
 I'm Jemuel A. Villaret, currently a first year at Quezon City University. An Aspiring Cybersecurity Analyst & Game Developer on the Side
 ## Tools/Software I worked with.
 <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" /></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="Github" /></a>
+<a href="http://kali.org/"><img src="https://skillicons.dev/icons?i=kali" width="48" height="48" alt="Kali" /></a>
+
+
 <!--
 **jemuelvi/jemuelvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
