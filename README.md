@@ -1,4 +1,6 @@
-## Hi there 👋
+## I'm Jemuel A. Villaret, currently a first year at Quezon City University. An Aspiring Cybersecurity Analyst & Game Developer on the Side.
+## Tools I worked with
+##
 
 <!--
 **jemuelvi/jemuelvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
