@@ -1,8 +1,7 @@
 ## About me
 I'm Jemuel A. Villaret, currently a first year at Quezon City University. An Aspiring Cybersecurity Analyst & Game Developer on the Side
 ## Tools/Software I worked with.
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
-
+[![My Skills](https://skillicons.dev/icons?i=vscode,git,github,html,css,js,py,react,figma)](https://skillicons.dev)
 <!--
 **jemuelvi/jemuelvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
