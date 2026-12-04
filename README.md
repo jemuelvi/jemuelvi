@@ -1,4 +1,4 @@
-## I'm Jemuel A. Villaret, currently a first year at Quezon City University. An Aspiring Cybersecurity Analyst & Game Developer on the Side.
+# I'm Jemuel A. Villaret, currently a first year at Quezon City University. An Aspiring Cybersecurity Analyst & Game Developer on the Side.
 ## Tools I worked with
 ##
 
