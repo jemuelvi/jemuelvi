@@ -8,7 +8,7 @@ I'm Jemuel A. Villaret, currently a first year at Quezon City University. An Asp
 <a href="https://netbeans.apache.org/front/main/index.html"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netbeans/netbeans-original.svg" width="48" height="48" alt="Netbeans" /></a>
 <a href="https://developer.android.com/studio"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="48" height="48" alt="Android Studio" /></a>
 ## **Currently Learning Languages**
-<a href="https://github.com/your-username">
+<a href="https://github.com/jemuelvi">
 <img src="https://skillicons.dev/icons?i=cpp" width ="48" height= "48" alt="CPP"/>
 <img src="https://skillicons.dev/icons?i=c" width ="48" height= "48" alt="C"/>
 <img src="https://skillicons.dev/icons?i=java" width ="48" height= "48" alt="Java"/>
